@@ -1,3 +1,10 @@
+### enabling developer mode
+
+Start by enabling developer mode on your device. Open the phone’s Settings and find and
+select System ➪ “About phone.” Scroll to the bottom of the resulting list until “Build number” is visible.
+
+![](https://i.imgur.com/GcdYHND.png)
+
 ### Android Software Stack
 
 The Android software stack is a **Linux kernel and a collection of C/C++ libraries exposed through**
