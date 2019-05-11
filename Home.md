@@ -1,3 +1,8 @@
+### Performance
+
+Generally, **100 to 200ms is the threshold** at which users perceive a delay or “jank” in an application,
+so you should always endeavor to respond to user input within that timeframe.
+
 ### Android Support Library Package
 
 It’s good practice to use the Support Library rather than the framework APIs when you want to support devices running earlier platform releases, and where the Support Library offers all the functionality you require.
