@@ -1,3 +1,9 @@
+**AppCompatActivity** is a variation of the Activity class supplied by the Android Support Library,
+which provides backward compatibility. Using AppCompatActivity in preference to the Activity
+class is considered best practice.
+
+* * * 
+
 ### enabling developer mode
 
 Start by enabling developer mode on your device. Open the phone’s Settings and find and
