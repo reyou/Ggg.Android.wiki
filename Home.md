@@ -6,6 +6,8 @@ suitable alternative.
 
 ![](https://i.imgur.com/p6HKe8V.png)
 
+![](https://i.imgur.com/CfPSrVJ.png)
+
 * * * 
 
 **AppCompatActivity** is a variation of the Activity class supplied by the Android Support Library,
