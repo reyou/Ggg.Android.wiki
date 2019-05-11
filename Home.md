@@ -1,3 +1,13 @@
+### Android Support Library Package
+
+It’s good practice to use the Support Library rather than the framework APIs when you want to support devices running earlier platform releases, and where the Support Library offers all the functionality you require.
+Accordingly, the examples in this book will target Android 8.1 (API Level 27) and use the support library APIs where available, in preference to the framework, while highlighting specific areas where the Support Library may not be a
+suitable alternative.
+
+![](https://i.imgur.com/p6HKe8V.png)
+
+* * * 
+
 **AppCompatActivity** is a variation of the Activity class supplied by the Android Support Library,
 which provides backward compatibility. Using AppCompatActivity in preference to the Activity
 class is considered best practice.
